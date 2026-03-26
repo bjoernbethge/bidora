@@ -1,5 +1,7 @@
 # BiDoRA: Bi-Level Optimization for Parameter-Efficient Fine-Tuning
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N71WOHZ3)
+
 **BiDoRA** is a Python package implementing true BiDoRA (Bi-level Optimization-Based Weight-Decomposed Low-Rank Adaptation) for efficient fine-tuning of Large Language Models. Specifically optimized for:
 - 3D Code Generation (Rust, Blender, CAD)
 - Spatial Intelligence Tasks
